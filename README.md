@@ -11,11 +11,11 @@
 Automatically collects public HTTP, SOCKS4 and SOCKS5 proxy endpoints, removes duplicates, filters invalid addresses, and publishes plain-text lists maintained by **Tony Nguyen**.
 
 <!-- AUTO-STATS:START -->
-- **Total proxy:** 21,898
-- **HTTP:** 9,954
-- **SOCKS4:** 4,398
-- **SOCKS5:** 9,815
-- **Last update:** Sat, 26 Dec 2026 23:24:51 ICT
+- **Total proxy:** 22,222
+- **HTTP:** 10,626
+- **SOCKS4:** 4,283
+- **SOCKS5:** 9,644
+- **Last update:** Sun, 27 Dec 2026 03:53:55 ICT
 <!-- AUTO-STATS:END -->
 
 ## Download lists
@@ -27,19 +27,19 @@ Each file contains one `ip:port` entry per line after the header:
 - [SOCKS5 proxies](socks5.txt)
 
 <!-- AUTO-DOWNLOADS:START -->
-### HTTP (9,954 proxies)
+### HTTP (10,626 proxies)
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/http.txt -o http.txt
 ```
 
-### SOCKS4 (4,398 proxies)
+### SOCKS4 (4,283 proxies)
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/socks4.txt -o socks4.txt
 ```
 
-### SOCKS5 (9,815 proxies)
+### SOCKS5 (9,644 proxies)
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/socks5.txt -o socks5.txt
